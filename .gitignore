@@ -24,6 +24,8 @@
 # Eseguibili generati
 linux/*
 !linux/.gitkeep
+applesilicondoom/*
+!applesilicondoom/.gitkeep
 
 build/
 dist/
