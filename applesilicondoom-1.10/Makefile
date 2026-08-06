@@ -11,7 +11,7 @@ LDFLAGS=-L/usr/X11R6/lib
 LIBS=-lXext -lX11 -lnsl -lm
 
 # subdirectory for objects
-O=linux
+O=applesilicon
 
 # not too sophisticated dependency
 OBJS=				\
@@ -77,15 +77,15 @@ OBJS=				\
 		$(O)/info.o				\
 		$(O)/sounds.o
 
-all:	 $(O)/linuxxdoom
+all:	 $(O)/applesilicondoom
 
 clean:
 	rm -f *.o *~ *.flc
-	rm -f linux/*
+	rm -f applesilicon/*
 
-$(O)/linuxxdoom:	$(OBJS) $(O)/i_main.o
+$(O)/applesilicondoom:	$(OBJS) $(O)/i_main.o
 	$(CC) $(CFLAGS) $(LDFLAGS) $(OBJS) $(O)/i_main.o \
-	-o $(O)/linuxxdoom $(LIBS)
+	-o $(O)/applesilicondoom $(LIBS)
 
 $(O)/%.o:	%.c
 	$(CC) $(CFLAGS) -c $< -o $@
