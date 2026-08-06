@@ -1,0 +1,77 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Trashes
+.Spotlight-V100
+.fseventsd
+.TemporaryItems
+.VolumeIcon.icns
+
+# Compilazione C
+*.o
+*.a
+*.dylib
+*.so
+*.dSYM
+*.dSYM/
+*.dSYM.zip
+*.gcda
+*.gcno
+*.gcov
+
+# Eseguibili generati
+linux/*
+!linux/.gitkeep
+
+build/
+dist/
+out/
+
+# File temporanei
+*~
+*.swp
+*.swo
+*.tmp
+*.bak
+*.orig
+*.rej
+
+# Log e diagnostica
+*.log
+*.trace
+core
+core.*
+crash-*
+
+# WAD locali: dati di gioco, non sorgenti
+*.wad
+*.WAD
+
+# Configurazioni locali
+.env
+.env.*
+!.env.example
+
+# Xcode
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.xccheckout
+*.xcscmblueprint
+*.moved-aside
+*.pbxuser
+!default.pbxuser
+
+# Swift Package Manager, se usato in futuro
+.build/
+.swiftpm/
+
+# IDE
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/settings.json
